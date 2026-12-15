@@ -58,3 +58,8 @@ voice_binary_train
 
 CI/results
 CI/data
+# local junk (do not commit build output or editor files)
+__pycache__/
+nohup.out
+*.gch
+a.out
